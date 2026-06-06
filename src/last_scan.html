@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Storage Steward Report</title>
+  <style>
+    :root {
+      --bg: #f4f1e8;
+      --panel: #fff9ef;
+      --ink: #1b1a17;
+      --accent: #0f766e;
+      --muted: #6b665f;
+      --line: #d8cfbf;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Segoe UI, Tahoma, sans-serif; color: var(--ink); background: linear-gradient(135deg, #efe7da 0%, #f4f1e8 100%); }
+    .shell { max-width: 1080px; margin: 0 auto; padding: 28px; }
+    .hero { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; box-shadow: 0 12px 24px rgba(27,26,23,0.06); }
+    h1 { margin: 0 0 10px; font-size: 30px; }
+    .meta { color: var(--muted); margin-bottom: 12px; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 16px; }
+    .kpi { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+    .kpi strong { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+    .kpi span { font-size: 22px; color: var(--accent); }
+    .roots { margin-top: 18px; padding-left: 18px; color: var(--muted); }
+    .table-wrap { margin-top: 18px; background: #fff; border-radius: 12px; border: 1px solid var(--line); overflow: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 760px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #eee4d4; text-align: left; vertical-align: top; }
+    th { background: #faf3e6; color: #4b453d; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+    tr:hover td { background: #fffdf8; }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <h1>Local Storage Steward</h1>
+      <div class="meta">Generated: 2026-06-06T07:45:35.255532+00:00</div>
+      <div class="kpis">
+        <div class="kpi"><strong>Recommendations</strong><span>1</span></div>
+        <div class="kpi"><strong>Reclaimable Bytes</strong><span>503,949,628</span></div>
+      </div>
+      <ul class="roots"><li>C:\Users\sxhil_25660\Downloads</li><li>C:\Users\sxhil_25660\Desktop</li><li>C:\Users\sxhil_25660\Documents</li><li>C:\Users\sxhil_25660\AppData\Local\Temp</li></ul>
+    </section>
+    <section class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Path</th>
+            <th>Action</th>
+            <th>Risk</th>
+            <th>Bytes</th>
+            <th>Confidence</th>
+            <th>Reason</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>C:\Users\sxhil_25660\Desktop\.tmp.driveupload\30969</td><td>ask</td><td>review</td><td>503,949,628</td><td>0.35</td><td>no heuristic matched</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

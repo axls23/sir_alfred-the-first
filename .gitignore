@@ -1,0 +1,5 @@
+.env
+*.dll
+last_scan.json
+*.sqlite3
+__pycache__/

@@ -1,0 +1,16 @@
+{
+  "scan_timestamp": "2026-06-06T10:55:04.575531+00:00",
+  "scan_roots": [
+    "c:\\dev\\alfred\\demo-root\\Downloads"
+  ],
+  "recommendations": [
+    {
+      "path": "c:\\dev\\alfred\\demo-root\\Downloads\\cache.tmp",
+      "reason": "Item is active (liveness: 1.00). Skipping background GC.",
+      "risk_tier": "protected",
+      "estimated_space": 10,
+      "suggested_action": "ignore",
+      "confidence": 0.9
+    }
+  ]
+}
